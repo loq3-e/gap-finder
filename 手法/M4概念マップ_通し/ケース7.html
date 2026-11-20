@@ -1,0 +1,59 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ケース7 概念マップ</title><style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1f2328;--muted:#656d76;--line:#d8dadd;--edge:#9aa1a9;
+--miss:#c2410c;--miss-bg:#fff1e8;--pre-bg:#f1f3f5;--q:#1d4ed8;--q-bg:#eef3ff;
+--hi:#b91c1c;--md:#b45309;--lo:#4b5563}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1e2125;--fg:#e6e8eb;--muted:#9aa1a9;--line:#33383e;--edge:#6b737c;
+--miss:#fb923c;--miss-bg:#3a2416;--pre-bg:#262a2f;--q:#93b4ff;--q-bg:#1c2540;--hi:#f87171;--md:#fbbf24;--lo:#9ca3af}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:20px;margin:0 0 4px}.sub{color:var(--muted);font-size:13px;margin:0 0 20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 16px}
+h2{font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.tag{font-size:11px;font-weight:600;border-radius:4px;padding:1px 6px;color:#fff}
+.tag.a{background:var(--miss)}.tag.b{background:var(--muted)}.tag.c{background:var(--md)}.tag.d{background:var(--q)}
+.map{overflow-x:auto}.map svg{display:block;margin:0 auto;max-width:100%;height:auto}
+.edge{fill:none;stroke:var(--edge);stroke-width:1.4}.edge.hot{stroke:var(--miss);stroke-width:2}
+.node rect{stroke-width:1.5}.node text{text-anchor:middle;fill:var(--fg)}
+.node .nm{font-size:13px;font-weight:600}.node .id{font-size:10.5px;fill:var(--muted)}
+.node.missing rect{fill:var(--miss-bg);stroke:var(--miss);stroke-width:2.5}
+.node.prereq rect{fill:var(--pre-bg);stroke:var(--line)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.lg-m{background:var(--miss-bg);border:2px solid var(--miss)}.lg-p{background:var(--pre-bg);border:1px solid var(--line)}
+ul.concepts{margin:0;padding-left:18px}ul.concepts li{margin:4px 0}.def{color:var(--muted);font-size:13.5px}
+.conf{display:inline-flex;align-items:center;gap:10px}.meter{display:inline-flex;gap:3px}
+.meter span{width:22px;height:8px;border-radius:2px;background:var(--line)}
+.conf.high .meter span{background:var(--hi)}.conf.medium .meter span:nth-child(-n+2){background:var(--md)}.conf.low .meter span:first-child{background:var(--lo)}
+.conf b{font-size:16px}.conf.high b{color:var(--hi)}.conf.medium b{color:var(--md)}.conf.low b{color:var(--lo)}
+.question{background:var(--q-bg);border-left:4px solid var(--q);border-radius:6px;padding:10px 14px;margin:0}
+.empty{color:var(--muted);text-align:center;padding:24px 0}
+details summary{cursor:pointer;color:var(--muted);font-size:13.5px}pre{white-space:pre-wrap;margin:6px 0 0;font:13px/1.6 ui-monospace,Menlo,monospace}
+dl{margin:8px 0 0}dt{font-weight:600;font-size:13px;margin-top:8px}dd{margin:2px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left}
+a{color:var(--q)}
+</style></head><body><main><h1>ケース7 の概念マップ</h1><p class="sub"><a href="index.html">一覧へ戻る</a></p><section id="a"><h2><span class="tag a">a</span>見直したい概念</h2><div class="map"><svg viewBox="0 0 224 334" width="224" role="img" aria-label="概念マップ">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--edge)"/></marker></defs>
+<path class="edge" d="M112,82 C112,110 112,110 112,136" marker-end="url(#arr)"/>
+<path class="edge hot" d="M112,196 C112,224 112,224 112,250" marker-end="url(#arr)"/>
+<g class="node missing" data-id="LA-EIG-01" transform="translate(24,252)">
+<title>固有値の定義（LA-EIG-01）
+Av=λv を満たすλが固有値であることの理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">固有値の定義</text>
+<text class="id" x="88.0" y="50">LA-EIG-01</text>
+</g>
+<g class="node prereq" data-id="LA-MAT-01" transform="translate(24,24)">
+<title>行列の定義（LA-MAT-01）
+行列がm×n個のスカラーを長方形に並べたものであり、成分・行・列・サイズ(m×n)で表されることの理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">行列の定義</text>
+<text class="id" x="88.0" y="50">LA-MAT-01</text>
+</g>
+<g class="node prereq" data-id="LA-MAT-03" transform="translate(24,138)">
+<title>行列の積（LA-MAT-03）
+行列の積ABが、Aの列数とBの行数が一致する場合に定義され、(AB)_ij=Σ a_ik b_kj で計算されることの理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">行列の積</text>
+<text class="id" x="88.0" y="50">LA-MAT-03</text>
+</g>
+</svg></div><div class="legend"><span><i class="lg-m"></i>見直したい概念</span><span><i class="lg-p"></i>その前提となる概念</span><span>矢印：前提 → 発展</span></div><ul class="concepts" style="margin-top:12px"><li><b>固有値の定義</b>（LA-EIG-01）<div class="def">Av=λv を満たすλが固有値であることの理解</div></li></ul></section><section id="b"><h2><span class="tag b">b</span>そう判断した理由</h2><p style="margin:0">自己説明にある「固有値が『Av=λvを満たすλ』という意味であることは特に意識せず、ただ計算だけしました」という記述から、固有値を定義やベクトルとの関係性ではなく単なる計算手続き・結果として捉えていることが分かります。</p></section><section id="c"><h2><span class="tag c">c</span>AIの確信度</h2><div class="conf high"><span class="meter"><span></span><span></span><span></span></span><b>高</b><span class="def">（high）</span></div></section><section id="d"><h2><span class="tag d">d</span>考えてみよう</h2><p class="question">求めた固有値 λ = -2 や -3 は、行列 A とゼロでないベクトル v の間にどのような関係（Av = λv）を成り立たせる値でしょうか？また、なぜ det(A - λI) = 0 という方程式を解くことでその λ が求められるのか、説明できますか？</p></section><section><details><summary>入力（問題・解答・自己説明）を表示</summary><dl><dt>問題</dt><dd><pre>行列 A=[[0,1],[-6,-5]] の固有値を求めよ。</pre></dd><dt>解答</dt><dd><pre>det(A−λI) = λ²+5λ+6 = 0 として、λ=−2, −3 を得た。</pre></dd><dt>自己説明</dt><dd><pre>公式さえ知っていれば解けると思って、固有値が「Av=λvを満たすλ」という意味であることは特に意識せず、ただ計算だけしました。</pre></dd></dl></details></section></main></body></html>

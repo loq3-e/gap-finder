@@ -1,0 +1,85 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ケース5 概念マップ</title><style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1f2328;--muted:#656d76;--line:#d8dadd;--edge:#9aa1a9;
+--miss:#c2410c;--miss-bg:#fff1e8;--pre-bg:#f1f3f5;--q:#1d4ed8;--q-bg:#eef3ff;
+--hi:#b91c1c;--md:#b45309;--lo:#4b5563}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1e2125;--fg:#e6e8eb;--muted:#9aa1a9;--line:#33383e;--edge:#6b737c;
+--miss:#fb923c;--miss-bg:#3a2416;--pre-bg:#262a2f;--q:#93b4ff;--q-bg:#1c2540;--hi:#f87171;--md:#fbbf24;--lo:#9ca3af}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:20px;margin:0 0 4px}.sub{color:var(--muted);font-size:13px;margin:0 0 20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 16px}
+h2{font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.tag{font-size:11px;font-weight:600;border-radius:4px;padding:1px 6px;color:#fff}
+.tag.a{background:var(--miss)}.tag.b{background:var(--muted)}.tag.c{background:var(--md)}.tag.d{background:var(--q)}
+.map{overflow-x:auto}.map svg{display:block;margin:0 auto;max-width:100%;height:auto}
+.edge{fill:none;stroke:var(--edge);stroke-width:1.4}.edge.hot{stroke:var(--miss);stroke-width:2}
+.node rect{stroke-width:1.5}.node text{text-anchor:middle;fill:var(--fg)}
+.node .nm{font-size:13px;font-weight:600}.node .id{font-size:10.5px;fill:var(--muted)}
+.node.missing rect{fill:var(--miss-bg);stroke:var(--miss);stroke-width:2.5}
+.node.prereq rect{fill:var(--pre-bg);stroke:var(--line)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.lg-m{background:var(--miss-bg);border:2px solid var(--miss)}.lg-p{background:var(--pre-bg);border:1px solid var(--line)}
+ul.concepts{margin:0;padding-left:18px}ul.concepts li{margin:4px 0}.def{color:var(--muted);font-size:13.5px}
+.conf{display:inline-flex;align-items:center;gap:10px}.meter{display:inline-flex;gap:3px}
+.meter span{width:22px;height:8px;border-radius:2px;background:var(--line)}
+.conf.high .meter span{background:var(--hi)}.conf.medium .meter span:nth-child(-n+2){background:var(--md)}.conf.low .meter span:first-child{background:var(--lo)}
+.conf b{font-size:16px}.conf.high b{color:var(--hi)}.conf.medium b{color:var(--md)}.conf.low b{color:var(--lo)}
+.question{background:var(--q-bg);border-left:4px solid var(--q);border-radius:6px;padding:10px 14px;margin:0}
+.empty{color:var(--muted);text-align:center;padding:24px 0}
+details summary{cursor:pointer;color:var(--muted);font-size:13.5px}pre{white-space:pre-wrap;margin:6px 0 0;font:13px/1.6 ui-monospace,Menlo,monospace}
+dl{margin:8px 0 0}dt{font-weight:600;font-size:13px;margin-top:8px}dd{margin:2px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left}
+a{color:var(--q)}
+</style></head><body><main><h1>ケース5 の概念マップ</h1><p class="sub"><a href="index.html">一覧へ戻る</a></p><section id="a"><h2><span class="tag a">a</span>見直したい概念</h2><div class="map"><svg viewBox="0 0 428 448" width="428" role="img" aria-label="概念マップ">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--edge)"/></marker></defs>
+<path class="edge" d="M316,82 C316,110 316,110 316,136" marker-end="url(#arr)"/>
+<path class="edge hot" d="M316,196 C316,281 214,281 214,364" marker-end="url(#arr)"/>
+<path class="edge" d="M112,82 C112,110 316,110 316,136" marker-end="url(#arr)"/>
+<path class="edge" d="M112,82 C112,110 112,110 112,136" marker-end="url(#arr)"/>
+<path class="edge" d="M112,196 C112,224 214,224 214,250" marker-end="url(#arr)"/>
+<path class="edge hot" d="M214,310 C214,338 214,338 214,364" marker-end="url(#arr)"/>
+<g class="node prereq" data-id="LA-DET-03" transform="translate(228,24)">
+<title>行列式の基本性質（多重線形性・交代性）（LA-DET-03）
+行の入れ替えで符号が変わる、同じ行があれば0になる等の性質の理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="16">行列式の基本性質（多重線</text>
+<text class="nm" x="88.0" y="32">形性・交代性）</text>
+<text class="id" x="88.0" y="50">LA-DET-03</text>
+</g>
+<g class="node prereq" data-id="LA-DET-05" transform="translate(228,138)">
+<title>行列式の積の性質（LA-DET-05）
+det(AB)=det(A)det(B)であることの理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">行列式の積の性質</text>
+<text class="id" x="88.0" y="50">LA-DET-05</text>
+</g>
+<g class="node missing" data-id="LA-DET-06" transform="translate(126,366)">
+<title>行列式と正則性の同値性（LA-DET-06）
+正方行列Aが正則であること、det(A)≠0であること、Ax=0が自明解のみを持つことが同値であるという理解（対偶として、Ax=0が非自明解を持つ ⇔ det(A)=0 ⇔ Aが正則でない）</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">行列式と正則性の同値性</text>
+<text class="id" x="88.0" y="50">LA-DET-06</text>
+</g>
+<g class="node prereq" data-id="LA-MAT-03" transform="translate(24,24)">
+<title>行列の積（LA-MAT-03）
+行列の積ABが、Aの列数とBの行数が一致する場合に定義され、(AB)_ij=Σ a_ik b_kj で計算されることの理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">行列の積</text>
+<text class="id" x="88.0" y="50">LA-MAT-03</text>
+</g>
+<g class="node prereq" data-id="LA-MAT-05" transform="translate(24,138)">
+<title>単位行列・零行列（LA-MAT-05）
+単位行列Iが積の単位元であること（AI=IA=A）、零行列の性質の理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">単位行列・零行列</text>
+<text class="id" x="88.0" y="50">LA-MAT-05</text>
+</g>
+<g class="node prereq" data-id="LA-MAT-07" transform="translate(126,252)">
+<title>正則行列の定義（LA-MAT-07）
+正方行列Aが正則であるとは、AB=BA=Iとなる行列Bが存在することであるという理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">正則行列の定義</text>
+<text class="id" x="88.0" y="50">LA-MAT-07</text>
+</g>
+</svg></div><div class="legend"><span><i class="lg-m"></i>見直したい概念</span><span><i class="lg-p"></i>その前提となる概念</span><span>矢印：前提 → 発展</span></div><ul class="concepts" style="margin-top:12px"><li><b>行列式と正則性の同値性</b>（LA-DET-06）<div class="def">正方行列Aが正則であること、det(A)≠0であること、Ax=0が自明解のみを持つことが同値であるという理解（対偶として、Ax=0が非自明解を持つ ⇔ det(A)=0 ⇔ Aが正則でない）</div></li></ul></section><section id="b"><h2><span class="tag b">b</span>そう判断した理由</h2><p style="margin:0">学習者は「det(A) = 0。よって正則ではない」と正しく計算・判定していますが、自己説明において「0になったから何かおかしいと思ったけど、理由はよくわからない」と述べており、行列式が0になることと正則性の関係（およびその意味）を理解できずに結果を出しています。</p></section><section id="c"><h2><span class="tag c">c</span>AIの確信度</h2><div class="conf high"><span class="meter"><span></span><span></span><span></span></span><b>高</b><span class="def">（high）</span></div></section><section id="d"><h2><span class="tag d">d</span>考えてみよう</h2><p class="question">行列Aの1行目と2行目（または1列目と2列目）の成分を比べてみると、どのような特徴がありますか？また、行列式が0になることと、その行列が逆行列を持たない（正則でない）ことにはどのような繋がりがあるか考えてみましょう。</p></section><section><details><summary>入力（問題・解答・自己説明）を表示</summary><dl><dt>問題</dt><dd><pre>行列 A=[[1,2],[1,2]] の行列式を求め、Aが正則かどうか判定せよ。</pre></dd><dt>解答</dt><dd><pre>det(A) = 1×2−2×1 = 0。よって正則ではない、と判定した。</pre></dd><dt>自己説明</dt><dd><pre>0になったから何かおかしいと思ったけど、理由はよくわからない。</pre></dd></dl></details></section></main></body></html>

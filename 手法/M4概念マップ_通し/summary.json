@@ -1,0 +1,94 @@
+[
+  {
+    "case_id": "ケース1",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-MAT-04"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース2",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-LEQ-07"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース3",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-LEQ-03",
+      "LA-LEQ-06"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース4",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-DET-02"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース5",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-DET-06"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース6",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-EIG-05"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース7",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-EIG-01"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース8",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-DIAG-02"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース9",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-DIAG-01",
+      "LA-DIAG-02"
+    ],
+    "confidence": "high"
+  },
+  {
+    "case_id": "ケース10",
+    "generated": true,
+    "errors": [],
+    "missing": [
+      "LA-VS-02"
+    ],
+    "confidence": "high"
+  }
+]

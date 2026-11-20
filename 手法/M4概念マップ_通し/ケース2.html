@@ -1,0 +1,59 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ケース2 概念マップ</title><style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1f2328;--muted:#656d76;--line:#d8dadd;--edge:#9aa1a9;
+--miss:#c2410c;--miss-bg:#fff1e8;--pre-bg:#f1f3f5;--q:#1d4ed8;--q-bg:#eef3ff;
+--hi:#b91c1c;--md:#b45309;--lo:#4b5563}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--card:#1e2125;--fg:#e6e8eb;--muted:#9aa1a9;--line:#33383e;--edge:#6b737c;
+--miss:#fb923c;--miss-bg:#3a2416;--pre-bg:#262a2f;--q:#93b4ff;--q-bg:#1c2540;--hi:#f87171;--md:#fbbf24;--lo:#9ca3af}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:20px;margin:0 0 4px}.sub{color:var(--muted);font-size:13px;margin:0 0 20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 16px}
+h2{font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.tag{font-size:11px;font-weight:600;border-radius:4px;padding:1px 6px;color:#fff}
+.tag.a{background:var(--miss)}.tag.b{background:var(--muted)}.tag.c{background:var(--md)}.tag.d{background:var(--q)}
+.map{overflow-x:auto}.map svg{display:block;margin:0 auto;max-width:100%;height:auto}
+.edge{fill:none;stroke:var(--edge);stroke-width:1.4}.edge.hot{stroke:var(--miss);stroke-width:2}
+.node rect{stroke-width:1.5}.node text{text-anchor:middle;fill:var(--fg)}
+.node .nm{font-size:13px;font-weight:600}.node .id{font-size:10.5px;fill:var(--muted)}
+.node.missing rect{fill:var(--miss-bg);stroke:var(--miss);stroke-width:2.5}
+.node.prereq rect{fill:var(--pre-bg);stroke:var(--line)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.lg-m{background:var(--miss-bg);border:2px solid var(--miss)}.lg-p{background:var(--pre-bg);border:1px solid var(--line)}
+ul.concepts{margin:0;padding-left:18px}ul.concepts li{margin:4px 0}.def{color:var(--muted);font-size:13.5px}
+.conf{display:inline-flex;align-items:center;gap:10px}.meter{display:inline-flex;gap:3px}
+.meter span{width:22px;height:8px;border-radius:2px;background:var(--line)}
+.conf.high .meter span{background:var(--hi)}.conf.medium .meter span:nth-child(-n+2){background:var(--md)}.conf.low .meter span:first-child{background:var(--lo)}
+.conf b{font-size:16px}.conf.high b{color:var(--hi)}.conf.medium b{color:var(--md)}.conf.low b{color:var(--lo)}
+.question{background:var(--q-bg);border-left:4px solid var(--q);border-radius:6px;padding:10px 14px;margin:0}
+.empty{color:var(--muted);text-align:center;padding:24px 0}
+details summary{cursor:pointer;color:var(--muted);font-size:13.5px}pre{white-space:pre-wrap;margin:6px 0 0;font:13px/1.6 ui-monospace,Menlo,monospace}
+dl{margin:8px 0 0}dt{font-weight:600;font-size:13px;margin-top:8px}dd{margin:2px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left}
+a{color:var(--q)}
+</style></head><body><main><h1>ケース2 の概念マップ</h1><p class="sub"><a href="index.html">一覧へ戻る</a></p><section id="a"><h2><span class="tag a">a</span>見直したい概念</h2><div class="map"><svg viewBox="0 0 224 334" width="224" role="img" aria-label="概念マップ">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--edge)"/></marker></defs>
+<path class="edge" d="M112,82 C112,110 112,110 112,136" marker-end="url(#arr)"/>
+<path class="edge hot" d="M112,196 C112,224 112,224 112,250" marker-end="url(#arr)"/>
+<g class="node prereq" data-id="LA-LEQ-05" transform="translate(24,24)">
+<title>行列の階数（rank）（LA-LEQ-05）
+階段形における0でない行の数として階数が定義されることの理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">行列の階数（rank）</text>
+<text class="id" x="88.0" y="50">LA-LEQ-05</text>
+</g>
+<g class="node prereq" data-id="LA-LEQ-06" transform="translate(24,138)">
+<title>解の存在・一意性の判定（LA-LEQ-06）
+rank(A)とrank([A|b])の比較により、解なし・一意解・無数の解を判定できることの理解</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">解の存在・一意性の判定</text>
+<text class="id" x="88.0" y="50">LA-LEQ-06</text>
+</g>
+<g class="node missing" data-id="LA-LEQ-07" transform="translate(24,252)">
+<title>同次連立方程式の解空間（LA-LEQ-07）
+Ax=0の解全体が部分空間をなすことの理解（基本解・自由変数によるパラメータ表示）</title>
+<rect width="176" height="58" rx="10"/>
+<text class="nm" x="88.0" y="22">同次連立方程式の解空間</text>
+<text class="id" x="88.0" y="50">LA-LEQ-07</text>
+</g>
+</svg></div><div class="legend"><span><i class="lg-m"></i>見直したい概念</span><span><i class="lg-p"></i>その前提となる概念</span><span>矢印：前提 → 発展</span></div><ul class="concepts" style="margin-top:12px"><li><b>同次連立方程式の解空間</b>（LA-LEQ-07）<div class="def">Ax=0の解全体が部分空間をなすことの理解（基本解・自由変数によるパラメータ表示）</div></li></ul></section><section id="b"><h2><span class="tag b">b</span>そう判断した理由</h2><p style="margin:0">学習者は「y=1, z=0 を代入してx=-2を得て、解は(x,y,z)=(-2,1,0)とした」「式を満たす組を1つ見つけたので、それを解として答えました」と述べており、特定の値を代入した1つの解のみを答えとし、自由変数を用いたすべての解の表現（パラメータ表示）を行っていません。</p></section><section id="c"><h2><span class="tag c">c</span>AIの確信度</h2><div class="conf high"><span class="meter"><span></span><span></span><span></span></span><b>高</b><span class="def">（high）</span></div></section><section id="d"><h2><span class="tag d">d</span>考えてみよう</h2><p class="question">問題文では「解を全て求めよ」と問われていますが、yやzに別の値を代入した場合も方程式は成り立ちますか？yやzの値を特定の数に固定せず、無数に存在する解全体をまとめて表すには、どのような工夫ができるでしょうか？</p></section><section><details><summary>入力（問題・解答・自己説明）を表示</summary><dl><dt>問題</dt><dd><pre>同次連立方程式 x+2y+3z=0、2x+4y+6z=0 の解を全て求めよ。</pre></dd><dt>解答</dt><dd><pre>2本目の式は1本目の2倍で同じ条件。y=1, z=0 を代入してx=-2を得て、解は(x,y,z)=(-2,1,0)とした。</pre></dd><dt>自己説明</dt><dd><pre>式を満たす組を1つ見つけたので、それを解として答えました。</pre></dd></dl></details></section></main></body></html>
