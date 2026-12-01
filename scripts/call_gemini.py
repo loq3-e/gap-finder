@@ -68,9 +68,24 @@ def build_prompt(prefix: str, problem: str, answer: str, explanation: str) -> st
     return f"{prefix}\n\n{input_block}"
 
 
+RETRY_STATUS = {429, 500, 503}
+RETRY_WAITS = [10, 30, 60, 120]  # 秒。混雑（503）やレート制限（429）のときに待って再試行する
+
+
 def call_gemini(client, prompt_text: str) -> str:
-    response = client.models.generate_content(model=MODEL, contents=prompt_text)
-    return response.text
+    from google.genai import errors
+
+    for attempt, wait in enumerate([0] + RETRY_WAITS):
+        if wait:
+            print(f"  再試行 {attempt}/{len(RETRY_WAITS)}：{wait}秒待機...", file=sys.stderr)
+            time.sleep(wait)
+        try:
+            response = client.models.generate_content(model=MODEL, contents=prompt_text)
+            return response.text
+        except errors.APIError as e:
+            if e.code not in RETRY_STATUS or attempt == len(RETRY_WAITS):
+                raise
+            print(f"  APIエラー {e.code}: {str(e)[:120]}", file=sys.stderr)
 
 
 def validate_output(raw_text: str, valid_ids: set[str]) -> tuple[dict | None, list[str]]:
@@ -166,14 +181,20 @@ def main():
         results = []
         for i, case in enumerate(cases):
             print(f"[{i+1}/{len(cases)}] {case.get('case_id', '?')} を実行中...", file=sys.stderr)
-            result = run_one_case(client, prefix, valid_ids, case)
+            try:
+                result = run_one_case(client, prefix, valid_ids, case)
+            except Exception as e:  # 再試行しても失敗したケースは記録して次へ進む
+                print(f"  失敗: {e}", file=sys.stderr)
+                result = {"case_id": case.get("case_id", "(unnamed)"), "raw_output": "",
+                          "parsed": None, "schema_errors": [f"API呼び出し失敗: {str(e)[:200]}"]}
             results.append(result)
             print(json.dumps(result, ensure_ascii=False, indent=2))
+            if args.out:  # 途中で止まっても結果が残るよう、1件ごとに保存する
+                args.out.write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
             if i < len(cases) - 1:
                 time.sleep(args.sleep)
 
         if args.out:
-            args.out.write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
             print(f"結果を {args.out} に保存しました。", file=sys.stderr)
 
     elif args.problem and args.answer and args.explanation:
