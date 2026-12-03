@@ -270,8 +270,21 @@ def main():
     # (case_id, 生テキスト) を集める
     items: list[tuple[str, str]] = []
     if args.results:
-        for r in json.loads(args.results.read_text(encoding="utf-8")):
-            items.append((r["case_id"], r["raw_output"]))
+        # 同じケースを複数回実行した結果（--repeat）の場合は、多数決の(a)と同じ(a)を出した試行を代表として使う
+        from evaluate import load_results, predicted_set  # noqa: E402
+        for cid, trials in load_results(args.results).items():
+            sets = [predicted_set(t) for t in trials]
+            valid = [s for s in sets if s is not None]
+            rep = trials[0]
+            if valid:
+                counts = {}
+                for s in valid:
+                    for c in s:
+                        counts[c] = counts.get(c, 0) + 1
+                majority = frozenset(c for c, k in counts.items() if k > len(valid) / 2)
+                rep = next((t for t, s in zip(trials, sets) if s == majority),
+                           next(t for t, s in zip(trials, sets) if s is not None))
+            items.append((cid, rep["raw_output"]))
     elif args.raw_dir:
         if not cases:
             ap.error("--raw-dir を使う場合は --cases でケース一覧を指定してください")

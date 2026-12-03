@@ -1,14 +1,22 @@
+---
+documentclass: bxjsarticle
+classoption: pandoc
+pdf-engine: lualatex
+header-includes:
+  - \usepackage{float}
+  - \floatplacement{figure}{H}
+---
+
 # 線形代数 問題セット
 
-協力者ID：＿＿＿＿＿＿＿＿　　実施日：＿＿＿＿＿＿＿＿
+協力者ID：＿＿＿＿＿＿＿実施日：＿＿＿＿＿＿＿＿
 
-## はじめに（必ず読んでください）
+## はじめに
 
-この問題セットは、解答の**正しさを評価するものではありません**。どのように考えて解いたかを知るためのものです。分からないところや迷ったところがあっても、そのまま書いてください。
+この問題セットは、どのように考えて解いたかを知るためのものなので、分からないところや迷ったところがあっても、そのまま書いてください。
 
 **解き方のルール**
-- 時間の目安は**50分**です。全問解けなくても構いません
-- 教科書・ノート・インターネット・生成AI・計算機は使わないでください
+- 時間の目安は**30分**です。全問解けなくても構いません
 - **途中式は省略せずに書いてください**。間違えたと思った部分も消さずに、線を引いて残してください
 
 **各問の「自己説明」欄の書き方**
@@ -20,20 +28,27 @@
 
 ---
 
+\newpage
+
 ## 問1
 
 次の連立一次方程式を解け。解がない場合や、解が1つに定まらない場合は、その理由も答えよ。
 $$\begin{cases} x+2y-z=1\\ 2x+4y+z=5\\ 3x+6y=6 \end{cases}$$
 
+
 **解答（途中式も書く）**
 
-<br><br><br><br><br><br><br><br>
+\newpage
+
+**問1 解答（続き）**
+
+\vfill
 
 **自己説明**
 
-<br><br><br>
+\noindent\framebox[\linewidth]{\rule{0pt}{3cm}}
 
----
+\newpage
 
 ## 問2
 
@@ -47,13 +62,17 @@ $$A=\begin{pmatrix}1&2&3\\2&4&7\\3&6&10\end{pmatrix}$$
 
 **解答（途中式も書く）**
 
-<br><br><br><br><br><br><br><br>
+\newpage
+
+**問2 解答（続き）**
+
+\vfill
 
 **自己説明**
 
-<br><br><br>
+\noindent\framebox[\linewidth]{\rule{0pt}{3cm}}
 
----
+\newpage
 
 ## 問3
 
@@ -67,13 +86,17 @@ $$B=\begin{pmatrix}3&1\\0&3\end{pmatrix}$$
 
 **解答（途中式も書く）**
 
-<br><br><br><br><br><br><br><br><br><br>
+\newpage
+
+**問3 解答（続き）**
+
+\vfill
 
 **自己説明**
 
-<br><br><br>
+\noindent\framebox[\linewidth]{\rule{0pt}{3cm}}
 
----
+\newpage
 
 ## 問4
 
@@ -87,12 +110,12 @@ $$A=\begin{pmatrix}1&1&a\\1&a&1\\a&1&1\end{pmatrix}$$
 
 **解答（途中式も書く）**
 
-<br><br><br><br><br><br><br><br><br><br><br><br>
+\newpage
+
+**問4 解答（続き）**
+
+\vfill
 
 **自己説明**
 
-<br><br><br>
-
----
-
-ご協力ありがとうございました。
+\noindent\framebox[\linewidth]{\rule{0pt}{3cm}}
