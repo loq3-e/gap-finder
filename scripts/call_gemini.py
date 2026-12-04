@@ -77,7 +77,8 @@ RETRY_STATUS = {429, 500, 503}
 RETRY_WAITS = [10, 30, 60, 120]  # 秒。混雑（503）やレート制限（429）のときに待って再試行する
 
 
-def call_gemini(client, prompt_text: str) -> str:
+def call_gemini(client, contents, config=None, model: str = MODEL) -> str:
+    """contents はプロンプト文字列、または画像・PDFのPartを含むリスト"""
     from google.genai import errors
 
     for attempt, wait in enumerate([0] + RETRY_WAITS):
@@ -85,7 +86,7 @@ def call_gemini(client, prompt_text: str) -> str:
             print(f"  再試行 {attempt}/{len(RETRY_WAITS)}：{wait}秒待機...", file=sys.stderr)
             time.sleep(wait)
         try:
-            response = client.models.generate_content(model=MODEL, contents=prompt_text)
+            response = client.models.generate_content(model=model, contents=contents, config=config)
             return response.text
         except errors.APIError as e:
             if e.code not in RETRY_STATUS or attempt == len(RETRY_WAITS):
